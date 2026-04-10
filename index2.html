@@ -1,0 +1,49 @@
+<html>
+
+<head>
+    <title>Events</title>
+    <style>
+        body.dark {
+            background-color: rgb(74, 18, 134);
+            background-color: rgb(126, 170, 147);
+            color: white;
+        }
+
+        button {
+            display: block;
+            margin: 5px;
+        }
+
+        .TextEntry {
+            margin-top: 12px;
+            margin-bottom: 15px;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>My talents</h1>
+    <p id="story">I have many talents</p>
+    <button onclick="goDark()">background color</button>
+    <div class="TextEntry">Type your name to know who you are:<input type="text" id="nameInput"></div>
+    <button onclick="typeandScream()">I know everything you do and everything you are good at</button>
+    <button onclick="Finishthestory()">Tell me more hobbies</button>
+    <script>
+        function typeandScream() {
+            var person = document.getElementById("nameInput").value;
+            alert("I know your hobbies " + person);
+            document.getElementById("story").innerHTML = person + " is good at coding, cooking, and playing video games";
+        }
+        function goDark() {
+            document.body.className = "dark";
+        }
+        function Finishthestory() {
+            var person = document.getElementById("nameInput").value;
+            document.getElementById("story").innerHTML = "I know  everything about you, " + person;
+        }
+
+    </script>
+
+</body>
+
+</html>
